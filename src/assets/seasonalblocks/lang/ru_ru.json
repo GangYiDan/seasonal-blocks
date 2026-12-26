@@ -1,0 +1,17 @@
+{
+  "seasonalblocks.screen.title": "Сезонные блоки",
+  "seasonalblocks.screen.current": "Текущий вид: %s",
+  "seasonalblocks.pause_button": "Сезонные блоки",
+  "seasonalblocks.button.vanilla_reset": "Вернуть обычные блоки",
+  "seasonalblocks.button.current_reset": "Вернуть вид на сегодня",
+  "seasonalblocks.button.done": "Готово",
+  "seasonalblocks.variant.vanilla": "Обычный",
+  "seasonalblocks.variant.christmas": "Рождество",
+  "seasonalblocks.variant.halloween": "Хэллоуин",
+  "seasonalblocks.variant.cny": "Лунный Новый год",
+  "seasonalblocks.variant.valentine": "День святого Валентина",
+  "seasonalblocks.variant.spring": "Весна",
+  "seasonalblocks.variant.summer": "Лето",
+  "seasonalblocks.variant.autumn": "Осень",
+  "seasonalblocks.variant.winter": "Зима"
+}

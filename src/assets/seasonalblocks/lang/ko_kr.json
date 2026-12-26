@@ -1,0 +1,17 @@
+{
+  "seasonalblocks.screen.title": "계절 블록",
+  "seasonalblocks.screen.current": "현재 모습: %s",
+  "seasonalblocks.pause_button": "계절 블록",
+  "seasonalblocks.button.vanilla_reset": "바닐라 블록으로 되돌리기",
+  "seasonalblocks.button.current_reset": "오늘의 모습으로 되돌리기",
+  "seasonalblocks.button.done": "완료",
+  "seasonalblocks.variant.vanilla": "바닐라",
+  "seasonalblocks.variant.christmas": "크리스마스",
+  "seasonalblocks.variant.halloween": "할로윈",
+  "seasonalblocks.variant.cny": "설날",
+  "seasonalblocks.variant.valentine": "밸런타인",
+  "seasonalblocks.variant.spring": "봄",
+  "seasonalblocks.variant.summer": "여름",
+  "seasonalblocks.variant.autumn": "가을",
+  "seasonalblocks.variant.winter": "겨울"
+}

@@ -1,0 +1,17 @@
+{
+  "seasonalblocks.screen.title": "四季方块",
+  "seasonalblocks.screen.current": "当前外观：%s",
+  "seasonalblocks.pause_button": "四季方块",
+  "seasonalblocks.button.vanilla_reset": "复原为原版方块",
+  "seasonalblocks.button.current_reset": "复原为当前节日方块",
+  "seasonalblocks.button.done": "完成",
+  "seasonalblocks.variant.vanilla": "原版",
+  "seasonalblocks.variant.christmas": "圣诞",
+  "seasonalblocks.variant.halloween": "万圣节",
+  "seasonalblocks.variant.cny": "春节",
+  "seasonalblocks.variant.valentine": "情人节",
+  "seasonalblocks.variant.spring": "春季",
+  "seasonalblocks.variant.summer": "夏季",
+  "seasonalblocks.variant.autumn": "秋季",
+  "seasonalblocks.variant.winter": "冬季"
+}

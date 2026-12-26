@@ -1,0 +1,17 @@
+{
+  "seasonalblocks.screen.title": "Blocs saisonniers",
+  "seasonalblocks.screen.current": "Apparence actuelle : %s",
+  "seasonalblocks.pause_button": "Blocs saisonniers",
+  "seasonalblocks.button.vanilla_reset": "Revenir aux blocs vanilla",
+  "seasonalblocks.button.current_reset": "Revenir à l'apparence du jour",
+  "seasonalblocks.button.done": "Terminé",
+  "seasonalblocks.variant.vanilla": "Vanilla",
+  "seasonalblocks.variant.christmas": "Noël",
+  "seasonalblocks.variant.halloween": "Halloween",
+  "seasonalblocks.variant.cny": "Nouvel An lunaire",
+  "seasonalblocks.variant.valentine": "Saint-Valentin",
+  "seasonalblocks.variant.spring": "Printemps",
+  "seasonalblocks.variant.summer": "Été",
+  "seasonalblocks.variant.autumn": "Automne",
+  "seasonalblocks.variant.winter": "Hiver"
+}

@@ -1,0 +1,17 @@
+{
+  "seasonalblocks.screen.title": "季節のブロック",
+  "seasonalblocks.screen.current": "現在の見た目：%s",
+  "seasonalblocks.pause_button": "季節のブロック",
+  "seasonalblocks.button.vanilla_reset": "バニラのブロックに戻す",
+  "seasonalblocks.button.current_reset": "今日の見た目に戻す",
+  "seasonalblocks.button.done": "完了",
+  "seasonalblocks.variant.vanilla": "バニラ",
+  "seasonalblocks.variant.christmas": "クリスマス",
+  "seasonalblocks.variant.halloween": "ハロウィン",
+  "seasonalblocks.variant.cny": "旧正月",
+  "seasonalblocks.variant.valentine": "バレンタイン",
+  "seasonalblocks.variant.spring": "春",
+  "seasonalblocks.variant.summer": "夏",
+  "seasonalblocks.variant.autumn": "秋",
+  "seasonalblocks.variant.winter": "冬"
+}
