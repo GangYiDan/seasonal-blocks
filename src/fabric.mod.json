@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "seasonalblocks",
+  "version": "1.0.0",
+  "name": "Seasonal Blocks",
+  "description": "Automatically retextures crafting tables, furnaces, oak doors and oak planks into festival and seasonal looks based on your system date: Halloween, Lunar New Year, Valentine's, Christmas and the four seasons. Pick any look from the pause menu, with one-click resets to vanilla blocks or to today's festival. UI text follows the game language.",
+  "authors": ["GangYiDan"],
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["jikui.seasonalblocks.SeasonalBlocksClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "26.3",
+    "fabric-screen-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}
